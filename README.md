@@ -90,7 +90,7 @@ uvicorn app.main:app --reload
 
 ## Тесты
 
-Тесты работают на in-memory SQLite и не требуют запущенного PostgreSQL:
+Тесты работают на in-memory SQLite, а также не требуют запущенного PostgreSQL:
 
 ```bash
 pip install -r requirements.txt
@@ -152,7 +152,7 @@ pytest
 
 ### Формирование подписи
 
-`SHA256` от конкатенации значений в алфавитном порядке ключей + секретный ключ:
+`SHA256` от конкатенации значений в алфавитном порядке ключей, + секретный ключ:
 
 ```
 sha256(f"{account_id}{amount}{transaction_id}{user_id}{SECRET_KEY}")
