@@ -1,7 +1,6 @@
 # Backend Test — Платёжный сервис (FastAPI + PostgreSQL)
 
-<!-- Замените OWNER/REPO на свой путь после публикации на GitHub -->
-![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/MichaelMamoyan/Backend-test-work/actions/workflows/ci.yml/badge.svg)
 
 Асинхронный REST API для работы с пользователями, счетами и платежами.
 Обработка вебхуков от «сторонней платёжной системы» с проверкой подписи.
